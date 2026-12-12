@@ -8,7 +8,9 @@ This project is an attempt to provide an alternative to [Exposed DAO](https://gi
 
 ## Maintenance status
 
-This library is **no longer actively maintained**. GADT-style Exposed mappings are no tnat necessary now that AI agents can generate mapping code ad hoc for each schema and entity model. The repository and Maven artifacts remain available for existing users (including the optional `crud-with-mapper` module in [exposed-vertx-sql-client](https://github.com/huanshankeji/exposed-vertx-sql-client)), but expect no new features or routine fixes.
+This library is **no longer actively maintained**. GADT-style Exposed mappings are no tnat necessary now that AI agents can generate mapping code ad hoc for each schema and entity model. The repository and Maven artifacts remain available for existing users, but expect no new features or routine fixes.
+
+The development version requires Java 11 or newer. It uses the experimental mapper interfaces and `updateBuilderSetter` from [`kotlin-common-exposed`](https://github.com/huanshankeji/kotlin-common/tree/main/exposed).
 
 ## Highly experimental
 
